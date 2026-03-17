@@ -1,0 +1,40 @@
+{
+  "name": "video-url-transcriber-installer",
+  "version": "0.1.0",
+  "description": "One-command installer for the Video URL Transcriber skill in Hermes and compatible agents",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nativ3ai/video-url-transcriber-installer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nativ3ai/video-url-transcriber-installer/issues"
+  },
+  "homepage": "https://github.com/nativ3ai/video-url-transcriber-installer#readme",
+  "bin": {
+    "video-transcriber-installer": "bin/video-transcriber-installer.js",
+    "url-transcriber": "bin/video-transcriber-installer.js"
+  },
+  "files": [
+    "bin",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "postinstall": "node ./bin/video-transcriber-installer.js guide --short",
+    "publish:check": "node ./bin/video-transcriber-installer.js publish-check"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "transcription",
+    "video",
+    "yt-dlp",
+    "whisper",
+    "hermes",
+    "installer"
+  ]
+}
